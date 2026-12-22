@@ -1,0 +1,28 @@
+{
+  "kind": "erc",
+  "complete": true,
+  "truncated": false,
+  "checkedRules": [
+    "erc.reference-conflict",
+    "erc.sheet-interface",
+    "erc.pin-type-unsupported",
+    "erc.pin-type-inconsistent",
+    "erc.pin-unconnected",
+    "erc.input-undriven",
+    "erc.power-undriven",
+    "erc.output-conflict",
+    "erc.pin-conflict",
+    "erc.net-name-conflict",
+    "erc.wire-dangling",
+    "erc.wire-zero-length",
+    "erc.label-dangling",
+    "erc.no-connect-misplaced",
+    "erc.no-connect-connected"
+  ],
+  "issues": [],
+  "notes": [
+    "Pin electrical types come from embedded libraries. Signal inputs accept passive pins; power inputs require a power output on the same net.",
+    "Conditional tri-state and open-collector/open-emitter drive states are not simulated.",
+    "Simulation exclusion and footprint assignment do not remove physical ERC connections."
+  ]
+}

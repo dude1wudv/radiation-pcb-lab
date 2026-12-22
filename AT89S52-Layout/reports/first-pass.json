@@ -1,0 +1,1358 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T07:07:37",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 139.85,
+                        "y": 89.75
+                    },
+                    "uuid": "8603e591-2ae1-48e3-a844-308e3d985919"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 139.85,
+                        "y": 86.6
+                    },
+                    "uuid": "a37075aa-438c-4f45-a5a1-7b423a32eaa1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 140.44,
+                        "y": 117.2
+                    },
+                    "uuid": "9f3c5690-aad6-4c01-898a-5b4a6029f2cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (XTAL1) 与原理图 (/XTAL1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C3 的焊盘 1 [XTAL1]",
+                    "pos": {
+                        "x": 140.44,
+                        "y": 116.25
+                    },
+                    "uuid": "b90b5742-a4a3-4961-ac4d-33adbabfa898"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 135.56,
+                        "y": 117.2
+                    },
+                    "uuid": "449b3741-dd71-4f4d-9f8c-cb8ba710b2fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (XTAL2) 与原理图 (/XTAL2) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C4 的焊盘 1 [XTAL2]",
+                    "pos": {
+                        "x": 135.56,
+                        "y": 116.25
+                    },
+                    "uuid": "f4c8715b-51f5-446d-bdd2-8f123e152ca4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 115.95,
+                        "y": 104.0
+                    },
+                    "uuid": "f156ae2f-2d9d-4ec0-a254-ee6587eeb2da"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (RST) 与原理图 (/RST) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C5 的焊盘 2 [RST]",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 104.0
+                    },
+                    "uuid": "3d52a1b0-bfd1-46a6-b829-c57a43ecacb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Schottky diode')",
+            "items": [
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 116.65,
+                        "y": 109.5
+                    },
+                    "uuid": "6f8e8a47-1731-4e99-903e-29f8d1c97b9d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (RST) 与原理图 (/RST) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 D1 的焊盘 1 [RST]",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 109.5
+                    },
+                    "uuid": "158bdf43-5eab-4c38-b92d-402603299288"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 79.0
+                    },
+                    "uuid": "2cb1487c-38bb-4461-bf5e-87239296ccae"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 88.0
+                    },
+                    "uuid": "c55f2cd8-b655-49e5-a930-26285da4ab31"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (MOSI) 与原理图 (/MOSI) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J2 的PTH 焊盘 2 [MOSI]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 90.54
+                    },
+                    "uuid": "3449fe9d-7cac-4a99-860e-32f280737511"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (MISO) 与原理图 (/MISO) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J2 的PTH 焊盘 3 [MISO]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 93.08
+                    },
+                    "uuid": "b46af753-74a8-4bf9-9f0b-f7d7ec92f641"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (SCK) 与原理图 (/SCK) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J2 的PTH 焊盘 4 [SCK]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 95.62
+                    },
+                    "uuid": "4b2e95c1-6c70-4ce1-8c2b-de7d39f7c781"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (RST) 与原理图 (/RST) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J2 的PTH 焊盘 5 [RST]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 98.16
+                    },
+                    "uuid": "9b472a77-77b4-465b-8b96-b3a569890d21"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 120.0
+                    },
+                    "uuid": "d4bc9b94-6f81-4b6f-b06c-20f9e7e79a75"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (TXD) 与原理图 (/TXD) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J3 的PTH 焊盘 1 [TXD]",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 120.0
+                    },
+                    "uuid": "12842586-5419-4d1e-8b01-3d2655a27abf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (RXD) 与原理图 (/RXD) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "J3 的PTH 焊盘 2 [RXD]",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 117.46
+                    },
+                    "uuid": "93b1299c-a70e-43dc-a844-2eaec51a9a81"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Resistor')",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 115.9125,
+                        "y": 106.75
+                    },
+                    "uuid": "43d46986-5ca3-4248-81a1-411c99b4bb2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (RST) 与原理图 (/RST) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R1 的焊盘 1 [RST]",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 106.75
+                    },
+                    "uuid": "1d88b34f-a682-4c53-8b65-f9546082303b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Resistor')",
+            "items": [
+                {
+                    "description": "封装 R2",
+                    "pos": {
+                        "x": 114.0875,
+                        "y": 112.25
+                    },
+                    "uuid": "21593748-09d7-4c6d-9aaf-d9b6ad85b2cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (RST) 与原理图 (/RST) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R2 的焊盘 2 [RST]",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 112.25
+                    },
+                    "uuid": "90e6e027-1fe6-4ef9-837b-443b81500b04"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '', 原理图: 'http://www.vishay.com/docs/31509/csc.pdf')",
+            "items": [
+                {
+                    "description": "封装 RN1",
+                    "pos": {
+                        "x": 144.5,
+                        "y": 83.0
+                    },
+                    "uuid": "416ef899-fe24-46ed-b750-e72df6ffba69"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad2)) 与原理图 (Net-(RN1-R1)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 2 [Net-(RN1-Pad2)]",
+                    "pos": {
+                        "x": 147.04,
+                        "y": 83.0
+                    },
+                    "uuid": "53c3bf67-2c14-4e77-ac1b-3e4fc33c35ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad3)) 与原理图 (Net-(RN1-R2)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 3 [Net-(RN1-Pad3)]",
+                    "pos": {
+                        "x": 149.58,
+                        "y": 83.0
+                    },
+                    "uuid": "6ac33255-446d-46ee-a25c-e22bd9f4886f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad4)) 与原理图 (Net-(RN1-R3)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 4 [Net-(RN1-Pad4)]",
+                    "pos": {
+                        "x": 152.12,
+                        "y": 83.0
+                    },
+                    "uuid": "66900563-2ff1-4f8c-a42a-9ca20b6fe040"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad5)) 与原理图 (Net-(RN1-R4)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 5 [Net-(RN1-Pad5)]",
+                    "pos": {
+                        "x": 154.66,
+                        "y": 83.0
+                    },
+                    "uuid": "d289d626-dcc8-49e1-a67e-c99ed4a95b60"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad6)) 与原理图 (Net-(RN1-R5)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 6 [Net-(RN1-Pad6)]",
+                    "pos": {
+                        "x": 157.2,
+                        "y": 83.0
+                    },
+                    "uuid": "6962c53e-9e97-4a31-8154-eaa8f0fc4980"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad7)) 与原理图 (Net-(RN1-R6)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 7 [Net-(RN1-Pad7)]",
+                    "pos": {
+                        "x": 159.74,
+                        "y": 83.0
+                    },
+                    "uuid": "910ad0bf-844f-4c11-907b-545b5825fef8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad8)) 与原理图 (Net-(RN1-R7)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 8 [Net-(RN1-Pad8)]",
+                    "pos": {
+                        "x": 162.28,
+                        "y": 83.0
+                    },
+                    "uuid": "24a6a2aa-c96a-4a6e-a75e-a9bbd66f9f6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad9)) 与原理图 (Net-(RN1-R8)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "RN1 的PTH 焊盘 9 [Net-(RN1-Pad9)]",
+                    "pos": {
+                        "x": 164.82,
+                        "y": 83.0
+                    },
+                    "uuid": "348901af-a4fb-43db-8c7d-b4b781db85ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Push button switch, generic, two pins')",
+            "items": [
+                {
+                    "description": "封装 SW1",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 120.5
+                    },
+                    "uuid": "04819625-3ce9-480b-956c-51a4d43ba85c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '', 原理图: 'https://ww1.microchip.com/downloads/en/DeviceDoc/doc1919.pdf')",
+            "items": [
+                {
+                    "description": "封装 U1",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 100.0
+                    },
+                    "uuid": "7c9d37bb-c774-4c54-a8a1-f2bdf8c1941a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (MOSI) 与原理图 (/MOSI) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 1 [MOSI]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 96.0
+                    },
+                    "uuid": "744c5eaa-8466-437d-a578-1022f4552f5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (MISO) 与原理图 (/MISO) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 2 [MISO]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 96.8
+                    },
+                    "uuid": "c28d638a-6f44-4c5b-8fc1-6bc6febbdc22"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (SCK) 与原理图 (/SCK) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 3 [SCK]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 97.6
+                    },
+                    "uuid": "f4eed56a-9294-4de4-8f79-07d77f78ed88"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (RST) 与原理图 (/RST) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 4 [RST]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 98.4
+                    },
+                    "uuid": "9fd4b993-f12a-4055-800b-9776c0389c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (RXD) 与原理图 (/RXD) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 5 [RXD]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 99.2
+                    },
+                    "uuid": "607e2270-e68a-4b24-93c5-c66294c8cbc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-NC-Pad6)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 6 [<no net>]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 100.0
+                    },
+                    "uuid": "64c276cd-9581-4557-b25c-ba6a197f3b1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (TXD) 与原理图 (/TXD) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 7 [TXD]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 100.8
+                    },
+                    "uuid": "ed7cbcdf-c971-4e0b-aae8-0e45d7e70927"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P3.2({slash}INT0)-Pad8)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 8 [<no net>]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 101.6
+                    },
+                    "uuid": "0bb38298-807c-4d7c-9d3a-fd18cddad6b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P3.3({slash}INT1)-Pad9)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 9 [<no net>]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 102.4
+                    },
+                    "uuid": "a5cf9994-dc71-4f0e-81cb-50a154d122ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P3.4(T0)-Pad10)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 10 [<no net>]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 103.2
+                    },
+                    "uuid": "eac79755-3c4a-4b93-a2e3-9af92de7e116"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P3.5(T1)-Pad11)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 11 [<no net>]",
+                    "pos": {
+                        "x": 134.3375,
+                        "y": 104.0
+                    },
+                    "uuid": "2f82507f-6912-4c7d-9465-809beb8c1664"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P3.6({slash}WR)-Pad12)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 12 [<no net>]",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 105.6625
+                    },
+                    "uuid": "e5f822b2-6a51-4276-acad-13608ca7a5a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P3.7({slash}RD)-Pad13)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 13 [<no net>]",
+                    "pos": {
+                        "x": 136.8,
+                        "y": 105.6625
+                    },
+                    "uuid": "228707f5-cd17-451e-bf61-8076f91f5007"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (XTAL2) 与原理图 (/XTAL2) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 14 [XTAL2]",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 105.6625
+                    },
+                    "uuid": "fa125d1e-614d-4d73-a665-65d6fe4c63a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (XTAL1) 与原理图 (/XTAL1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 15 [XTAL1]",
+                    "pos": {
+                        "x": 138.4,
+                        "y": 105.6625
+                    },
+                    "uuid": "4d73bda0-72e6-4222-a58b-153c6b1abbd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.0(A8)-Pad18)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 18 [<no net>]",
+                    "pos": {
+                        "x": 140.8,
+                        "y": 105.6625
+                    },
+                    "uuid": "dcc9b01a-55ff-4fa3-af74-ddbb4de9ded9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.1(A9)-Pad19)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 19 [<no net>]",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 105.6625
+                    },
+                    "uuid": "175a9192-3ad5-45f8-be55-2ce5d9506778"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.2(A10)-Pad20)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 20 [<no net>]",
+                    "pos": {
+                        "x": 142.4,
+                        "y": 105.6625
+                    },
+                    "uuid": "0f8ffcc3-c5ba-4755-b31c-e28adad5a1a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.3(A11)-Pad21)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 21 [<no net>]",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 105.6625
+                    },
+                    "uuid": "bfc08829-55b9-4819-95ef-244f34c98582"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.4(A12)-Pad22)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 22 [<no net>]",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 105.6625
+                    },
+                    "uuid": "6692454e-fc8d-4c29-9660-b06aedd9ffe9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.5(A13)-Pad23)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 23 [<no net>]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 104.0
+                    },
+                    "uuid": "1e387856-b0d6-4150-aa81-8571a3738d50"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.6(A14)-Pad24)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 24 [<no net>]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 103.2
+                    },
+                    "uuid": "09be1e1c-cac0-4431-bf7f-9508dd011e68"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P2.7(A15)-Pad25)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 25 [<no net>]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 102.4
+                    },
+                    "uuid": "53f23af2-61c7-40ba-961a-8213c1424291"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-{slash}PSEN-Pad26)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 26 [<no net>]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 101.6
+                    },
+                    "uuid": "2c6295a6-5670-4268-a9d8-3d2fbab9bbb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-ALE{slash}~{PROG}-Pad27)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 27 [<no net>]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 100.8
+                    },
+                    "uuid": "50e986fe-7dc3-4ab5-b146-a1f42184ba97"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-NC-Pad28)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 28 [<no net>]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 100.0
+                    },
+                    "uuid": "6e4b8be2-b292-4d2a-9e40-2340c2cfdc74"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad9)) 与原理图 (Net-(RN1-R8)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 30 [Net-(RN1-Pad9)]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 98.4
+                    },
+                    "uuid": "645a3d34-ac73-43ee-9b8e-a38c618db2ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad8)) 与原理图 (Net-(RN1-R7)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 31 [Net-(RN1-Pad8)]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 97.6
+                    },
+                    "uuid": "7255edb7-f103-45dc-8d2f-7317b100790a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad7)) 与原理图 (Net-(RN1-R6)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 32 [Net-(RN1-Pad7)]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 96.8
+                    },
+                    "uuid": "be011b74-bbb9-42ec-b27a-5c03d3d3a1a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad6)) 与原理图 (Net-(RN1-R5)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 33 [Net-(RN1-Pad6)]",
+                    "pos": {
+                        "x": 145.6625,
+                        "y": 96.0
+                    },
+                    "uuid": "0dbfaedb-6d78-4936-ba32-0b732f254c4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad5)) 与原理图 (Net-(RN1-R4)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 34 [Net-(RN1-Pad5)]",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 94.3375
+                    },
+                    "uuid": "6a8c4936-bb82-443a-ad9a-d840f66f0047"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad4)) 与原理图 (Net-(RN1-R3)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 35 [Net-(RN1-Pad4)]",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 94.3375
+                    },
+                    "uuid": "105b9471-27ff-4c00-b0be-02d20d25b0f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad3)) 与原理图 (Net-(RN1-R2)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 36 [Net-(RN1-Pad3)]",
+                    "pos": {
+                        "x": 142.4,
+                        "y": 94.3375
+                    },
+                    "uuid": "6f3cecb8-d3a5-4b32-b50e-0803e05b6c86"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(RN1-Pad2)) 与原理图 (Net-(RN1-R1)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 37 [Net-(RN1-Pad2)]",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 94.3375
+                    },
+                    "uuid": "599233f5-ca5a-419c-9deb-3182b56eec18"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-NC-Pad39)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 39 [<no net>]",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 94.3375
+                    },
+                    "uuid": "4cb87d5d-5224-40ca-8d7a-b36f4a63adf5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P1.0(T2)-Pad40)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 40 [<no net>]",
+                    "pos": {
+                        "x": 139.2,
+                        "y": 94.3375
+                    },
+                    "uuid": "7add4ac5-7a85-46f2-96a7-8884fa73b982"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P1.1(T2EX)-Pad41)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 41 [<no net>]",
+                    "pos": {
+                        "x": 138.4,
+                        "y": 94.3375
+                    },
+                    "uuid": "2e716e86-9945-42dc-b1be-e437e3cb98e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P1.2-Pad42)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 42 [<no net>]",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 94.3375
+                    },
+                    "uuid": "44c1a9cf-0ae8-4ccd-a841-296f052518d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P1.3-Pad43)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 43 [<no net>]",
+                    "pos": {
+                        "x": 136.8,
+                        "y": 94.3375
+                    },
+                    "uuid": "ebc60c20-8faf-46c0-9f7d-55228567d0b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘缺少原理图 (unconnected-(U1-P1.4-Pad44)) 指定的网络",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 44 [<no net>]",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 94.3375
+                    },
+                    "uuid": "185bb7b1-4b99-4323-aed5-579f45011b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Description' 不一致: (PCB: '', 原理图: 'Two pin crystal')",
+            "items": [
+                {
+                    "description": "封装 Y1",
+                    "pos": {
+                        "x": 140.44,
+                        "y": 112.0
+                    },
+                    "uuid": "2e70beea-91ea-44b6-92d6-8affdba21c27"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (XTAL1) 与原理图 (/XTAL1) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "Y1 的PTH 焊盘 1 [XTAL1]",
+                    "pos": {
+                        "x": 140.44,
+                        "y": 112.0
+                    },
+                    "uuid": "776409e9-ac57-4b8d-b9cb-4cb9c1f5c913"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (XTAL2) 与原理图 (/XTAL2) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "Y1 的PTH 焊盘 2 [XTAL2]",
+                    "pos": {
+                        "x": 135.56,
+                        "y": 112.0
+                    },
+                    "uuid": "5ec5ad98-bfa7-4ac8-954f-71ed9da24dae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "AT89S52-Min.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "封装 'R_Array_SIP9' 与库 'Resistor_THT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 RN1",
+                    "pos": {
+                        "x": 144.5,
+                        "y": 83.0
+                    },
+                    "uuid": "416ef899-fe24-46ed-b750-e72df6ffba69"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'PinHeader_1x02_P2.54mm_Vertical' 与库 'Connector_PinHeader_2.54mm' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 79.0
+                    },
+                    "uuid": "2cb1487c-38bb-4461-bf5e-87239296ccae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 139.85,
+                        "y": 89.75
+                    },
+                    "uuid": "8603e591-2ae1-48e3-a844-308e3d985919"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 139.85,
+                        "y": 86.6
+                    },
+                    "uuid": "a37075aa-438c-4f45-a5a1-7b423a32eaa1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 140.44,
+                        "y": 117.2
+                    },
+                    "uuid": "9f3c5690-aad6-4c01-898a-5b4a6029f2cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 135.56,
+                        "y": 117.2
+                    },
+                    "uuid": "449b3741-dd71-4f4d-9f8c-cb8ba710b2fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 115.95,
+                        "y": 104.0
+                    },
+                    "uuid": "f156ae2f-2d9d-4ec0-a254-ee6587eeb2da"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0805_2012Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 115.9125,
+                        "y": 106.75
+                    },
+                    "uuid": "43d46986-5ca3-4248-81a1-411c99b4bb2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0805_2012Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R2",
+                    "pos": {
+                        "x": 114.0875,
+                        "y": 112.25
+                    },
+                    "uuid": "21593748-09d7-4c6d-9aaf-d9b6ad85b2cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'PinHeader_1x06_P2.54mm_Vertical' 与库 'Connector_PinHeader_2.54mm' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 88.0
+                    },
+                    "uuid": "c55f2cd8-b655-49e5-a930-26285da4ab31"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'PinHeader_1x03_P2.54mm_Vertical' 与库 'Connector_PinHeader_2.54mm' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 120.0
+                    },
+                    "uuid": "d4bc9b94-6f81-4b6f-b06c-20f9e7e79a75"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

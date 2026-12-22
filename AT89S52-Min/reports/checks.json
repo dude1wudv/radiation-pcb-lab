@@ -1,0 +1,133 @@
+{
+  "kicad": "10.0.9",
+  "openpe_rules": 15,
+  "openpe_issues": 0,
+  "kicad_issues": 0,
+  "kicad_default_ignored": [
+    "single_global_label",
+    "four_way_junction",
+    "simulation_model_issue",
+    "footprint_filter"
+  ],
+  "parts": 15,
+  "connected_nets": 19,
+  "connected_endpoints": 60,
+  "intentionally_open": [
+    "U1.10",
+    "U1.11",
+    "U1.12",
+    "U1.13",
+    "U1.18",
+    "U1.19",
+    "U1.20",
+    "U1.21",
+    "U1.22",
+    "U1.23",
+    "U1.24",
+    "U1.25",
+    "U1.26",
+    "U1.27",
+    "U1.28",
+    "U1.39",
+    "U1.40",
+    "U1.41",
+    "U1.42",
+    "U1.43",
+    "U1.44",
+    "U1.6",
+    "U1.8",
+    "U1.9"
+  ],
+  "physical_nc": [
+    6,
+    28,
+    39
+  ],
+  "net_names": {
+    "XTAL1": [
+      "XTAL1",
+      "/XTAL1"
+    ],
+    "XTAL2": [
+      "XTAL2",
+      "/XTAL2"
+    ],
+    "RST": [
+      "RST",
+      "/RST"
+    ],
+    "MOSI": [
+      "MOSI",
+      "/MOSI"
+    ],
+    "MISO": [
+      "MISO",
+      "/MISO"
+    ],
+    "SCK": [
+      "SCK",
+      "/SCK"
+    ],
+    "TXD": [
+      "TXD",
+      "/TXD"
+    ],
+    "RXD": [
+      "RXD",
+      "/RXD"
+    ],
+    "P0.0": [
+      "Net-(RN1-Pad2)",
+      "Net-(RN1-R1)"
+    ],
+    "P0.1": [
+      "Net-(RN1-Pad3)",
+      "Net-(RN1-R2)"
+    ],
+    "P0.2": [
+      "Net-(RN1-Pad4)",
+      "Net-(RN1-R3)"
+    ],
+    "P0.3": [
+      "Net-(RN1-Pad5)",
+      "Net-(RN1-R4)"
+    ],
+    "P0.4": [
+      "Net-(RN1-Pad6)",
+      "Net-(RN1-R5)"
+    ],
+    "P0.5": [
+      "Net-(RN1-Pad7)",
+      "Net-(RN1-R6)"
+    ],
+    "P0.6": [
+      "Net-(RN1-Pad8)",
+      "Net-(RN1-R7)"
+    ],
+    "P0.7": [
+      "Net-(RN1-Pad9)",
+      "Net-(RN1-R8)"
+    ]
+  },
+  "checked_wiring": {
+    "+5V": "J1.1 J2.1 C1.1 C2.1 C5.1 RN1.1 SW1.1 U1.38 U1.29",
+    "GND": "J1.2 J2.6 J3.3 C1.2 C2.2 C3.2 C4.2 R1.2 D1.2 U1.16 U1.17",
+    "XTAL1": "U1.15 Y1.1 C3.1",
+    "XTAL2": "U1.14 Y1.2 C4.1",
+    "RST": "U1.4 R1.1 R2.2 D1.1 C5.2 J2.5",
+    "SW": "SW1.2 R2.1",
+    "MOSI": "J2.2 U1.1",
+    "MISO": "J2.3 U1.2",
+    "SCK": "J2.4 U1.3",
+    "TXD": "U1.7 J3.1",
+    "RXD": "U1.5 J3.2",
+    "P0.0": "U1.37 RN1.2",
+    "P0.1": "U1.36 RN1.3",
+    "P0.2": "U1.35 RN1.4",
+    "P0.3": "U1.34 RN1.5",
+    "P0.4": "U1.33 RN1.6",
+    "P0.5": "U1.32 RN1.7",
+    "P0.6": "U1.31 RN1.8",
+    "P0.7": "U1.30 RN1.9"
+  }
+}

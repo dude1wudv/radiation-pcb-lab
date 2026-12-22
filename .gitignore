@@ -1,0 +1,27 @@
+# Original research materials and independent upstream checkout
+/docs/
+/outputs/
+/OpenPE/
+*.zip
+*.7z
+*.doc*
+*.xls*
+.env*
+*.pem
+*.key
+*.pfx
+**/node_modules/
+**/__pycache__/
+*.pyc
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.lck
+~*
+*-backups/
+**/runs/
+**/reports/kicad.xml
+/AT89S52-Layout/reports/Angle.png
+/AT89S52-Layout/reports/*-check.png
+/AT89S52-Layout/reports/bindings.json
+/.local/
